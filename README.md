@@ -128,6 +128,13 @@ The APK will be produced at: `app/build/outputs/apk/debug/app-debug.apk`
 - [libsu](https://github.com/topjohnwu/libsu) (topjohnwu) — Root access library supporting Magisk, KernelSU and APatch
 - **Styrene B** font — Bundled with the app for tabular numerals. Check the font license before redistributing; if it is not freely redistributable, please remove it from your build.
 
+## How to Credit · Como dar crédito
+
+If you fork, redistribute, or reuse code from this repository, keep [LICENSE](LICENSE) and [NOTICE](NOTICE) intact and preserve credit to:
+
+- **SiliconFET** — original author of Thermal Monitor
+- **DFD (dfdx047)** — [https://github.com/dfdx047/Thermal-Monitor-Snapdragon](https://github.com/dfdx047/Thermal-Monitor-Snapdragon) (repository maintenance and adaptations)
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).

@@ -1,0 +1,14 @@
+Thermal Monitor — Snapdragon
+Original author: Copyright (c) 2026 SiliconFET
+Maintained / adapted by: DFD (dfdx047)
+Repository: https://github.com/dfdx047/Thermal-Monitor-Snapdragon
+
+Licensed under the MIT License (see LICENSE).
+
+Attribution & Provenance:
+- The core application in `app/src/main/kotlin/com/siliconfet/thermalmonitor/`
+  was authored by SiliconFET. No exclusive copyright headers by DFD (dfdx047)
+  were added to SiliconFET's files.
+- Bundled third-party assets (such as the Styrene B font) and dependencies
+  (Shizuku, AndroidX, Jetpack Compose, Material 3) remain under their
+  respective licenses; see README.md.
